@@ -1,0 +1,36 @@
+.cal-main-box{
+    border: none;
+    background-color: rgb(5, 5, 74)
+}
+
+.display{
+    border: 1.6px solid whitesmoke;
+    background-color: rgb(15, 15, 129);
+    height: 90px;
+    font-size: 40px;
+    color: whitesmoke;
+    text-align: right;
+    padding-right: 1rem;
+}
+
+
+.cal-btn{
+    border: none;
+    height: 70px;
+    font-size: 30px;
+    
+}
+
+.num{
+    background-color: rgb(175, 71, 7);
+    color: whitesmoke;
+}
+.clear, .del, .operation{
+    background-color: whitesmoke;
+    color:  rgb(175, 71, 7);
+}
+
+.equ2{
+    color: whitesmoke;
+    background-color: green;
+}
