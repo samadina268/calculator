@@ -51,7 +51,9 @@ del.forEach(btn =>{
 
 equal2.forEach(btn =>{
     btn.addEventListener("click", () => {
-        try{
+      if (currentInput !== "")
+      {
+          try{
             let result = eval(currentInput)
             display.value = result
             currentInput = ""
@@ -61,6 +63,7 @@ equal2.forEach(btn =>{
             display.value = "Error"
             currentInput = ""
         }
+      }
     })
 })
 
